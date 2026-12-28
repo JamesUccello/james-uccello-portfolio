@@ -12,7 +12,7 @@ const projects = [
       'Quiz logic, scoring, and answer tracking',
       'Full product lifecycle from design to deployment',
     ],
-    image: 'assets/projects/nec-app.jpg',
+    image: 'assets/projects/nec-app.jpg?v=2',
     live: 'https://apps.apple.com/us/app/nec-exam-prep-ca/id6748654051',
     github: 'https://github.com/JamesUccello',
   },
